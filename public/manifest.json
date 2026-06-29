@@ -1,0 +1,17 @@
+{
+  "short_name": "VerdeChat",
+  "name": "VerdeChat Real-time Messenger",
+  "icons": [
+    {
+      "src": "/src/assets/logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f0f2f5",
+  "theme_color": "#00a884",
+  "display": "standalone",
+  "orientation": "portrait"
+}
